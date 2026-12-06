@@ -1,0 +1,11 @@
+for (size_t i = 0; i < strlen(s); i++) 
+    if (s[i] == ' ') 
+        spaces++;
+
+i=0 - 1
+i<strlen(s) - n+1
+strlen - n*n + n
+i++ - n
+if - n
+
+=> Сложността е O(n*n).
